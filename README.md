@@ -1,2 +1,1 @@
-# CRConfigs
-CraftriseConfigs
+# Craftrise Configs
